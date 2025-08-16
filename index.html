@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <TITle>Reglas de Edicion Grafica</TITle>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            padding: 2rem;
+            color: #333;
+        }
+        
+        .table-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .table-header {
+            background: #1a365d;
+            color: white;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .table-header h2 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        
+        .download-btn {
+            background: #3182ce;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        
+        .download-btn:hover {
+            background: #2c5282;
+        }
+        
+        .download-icon {
+            margin-right: 8px;
+        }
+        
+        .table-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+        }
+        
+        .column {
+            flex: 1;
+            min-width: 300px;
+            padding: 1rem;
+        }
+        
+        .modern-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .modern-table th {
+            background-color: #2d3748;
+            color: white;
+            padding: 0.75rem;
+            text-align: left;
+        }
+        
+        .modern-table td {
+            padding: 0.75rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .modern-table tr:hover {
+            background-color: #f7fafc;
+        }
+        
+        .section-title {
+            color: #2d3748;
+            font-size: 1.25rem;
+            margin: 1.5rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3182ce;
+        }
+        
+        @media (max-width: 768px) {
+            .column {
+                flex: 100%;
+            }
+            
+            .table-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f4f8;
+            padding: 2rem;
+            color: #2d3748;
+        }
+        
+        .text-structure-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            padding: 2rem;
+        }
+        
+        .text-note {
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background-color: #ebf8ff;
+            border-left: 4px solid #4299e1;
+            border-radius: 4px;
+        }
+        
+        .text-structure-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .text-structure-table td {
+            padding: 1rem;
+            text-align: center;
+            position: relative;
+        }
+        
+        .code-cell {
+            font-weight: bold;
+            background-color: #edf2f7;
+            border-radius: 8px;
+            box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+        }
+        
+        .label-cell {
+            font-size: 0.9rem;
+            padding: 0.5rem;
+            background-color: #e6fffa;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+        }
+        
+        .empty-cell {
+            font-size: 0.9rem;
+            color: #718096;
+            background-color: #faf5ff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+        }
+        
+        .space-label {
+            font-size: 0.9rem;
+            text-align: center;
+            margin-top: 1rem;
+            padding: 0.5rem;
+            background-color: #faf5ff;
+            border-radius: 8px;
+            display: inline-block;
+            margin-right: 1rem;
+        }
+        
+        .content-row td {
+            border-bottom: 2px dashed #cbd5e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="table-container">
+        <div class="table-header">
+            <h2>Especificaciones de Capas CAD</h2>
+            <a href="https://drive.google.com/drive/folders/1zyf2datFwIvlrIMa78hebgOoA4djmYHU?usp=sharing" class="download-btn" >
+                <svg class="download-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Descargar Plantilla CAD
+            </a>
+        </div>
+        <div class="text-structure-container">
+            <p class="text-note">NOTA: TODOS LOS TEXTOS DEBEN IR AL CENTRO DEL POLIGONO</p>
+            
+            <table class="text-structure-table">
+                <tr class="content-row">
+                    <td class="code-cell">( 0 2 7 1 0 0 )</td>
+                    <td class="empty-cell">VACIO</td>
+                    <td class="code-cell">A V .</td>
+                    <td class="empty-cell">VACIO</td>
+                    <td class="code-cell">C O S T A N E R A</td>
+                </tr>
+                <tr>
+                    <td class="label-cell">CODIGO<br>6 DIGITOS</td>
+                    <td></td>
+                    <td class="label-cell">TIPO<br>ABREVIATURA</td>
+                    <td></td>
+                    <td class="label-cell">NOMBRE</td>
+                </tr>
+            </table>
+            
+
+        </div>
+        <div class="table-wrapper">
+            <div class="column">
+                <div class="section-title">CAPAS</div>
+                <table class="modern-table">
+                    <tr><td>AREA_DE_TERRENO_COMUN</td><td>140</td></tr>
+                    <tr><td>AREA_DE_TERRENO_COMUN_UCA</td><td>140</td></tr>
+                    <tr><td>DUCTO_01</td><td>1</td></tr>
+                    <tr><td>DUCTO_02</td><td>2</td></tr>
+                    <tr><td>DUCTO_03</td><td>3</td></tr>
+                    <tr><td>DUCTO_04</td><td>4</td></tr>
+                    <tr><td>DUCTO_05</td><td>5</td></tr>
+                    <tr><td>DUCTO_06(07;08;...)</td><td>6</td></tr>
+                    <tr><td>EDIFICA</td><td>8</td></tr>
+                    <tr><td>EDIFICA_UCA</td><td>8</td></tr>
+                    <tr><td>ESTACIONAMIENTO</td><td>87</td></tr>
+                    <tr>
+                        <td>PISO_01 <br>
+                            PISO_01_UCA<br>
+                            PISO_01_COMUN<br>
+                            PISO_01_COMUN_UCA<br>
+                            PISO_01_SINTECHO<br>
+                            PISO_01_SINTECHO_UCA<br>
+                            PISO_01_AIRES ...
+                        </td>
+                        <td>A, B COLOR 1<br>C, D COLOR 10<br>E, F COLOR 12</td>
+                    </tr>
+                    <tr>
+                        <td>PISO_02 <br>
+                            PISO_02_UCA<br>
+                            PISO_02_COMUN<br>
+                            PISO_02_COMUN_UCA<br>
+                            PISO_02_SINTECHO<br>
+                            PISO_02_SINTECHO_UCA<br>
+                            PISO_02_AIRES ...
+                        </td>
+                        <td>A, B COLOR 2<br>C, D COLOR 50<br>E, F COLOR 52</td>
+                    </tr>
+                    <tr>
+                        <td>PISO_03 <br>
+                            PISO_03_UCA<br>
+                            PISO_03_COMUN<br>
+                            PISO_03_COMUN_UCA<br>
+                            PISO_03_SINTECHO<br>
+                            PISO_03_SINTECHO_UCA<br>
+                            PISO_03_AIRES ...
+                        </td>
+                        <td>A, B COLOR 3<br>C, D COLOR 80<br>E, F COLOR 82</td>
+                    </tr>
+                    <tr>
+                        <td>PISO_04 <br>
+                            PISO_04_UCA<br>
+                            PISO_04_COMUN<br>
+                            PISO_04_COMUN_UCA<br>
+                            PISO_04_SINTECHO<br>
+                            PISO_04_SINTECHO_UCA<br>
+                            PISO_04_AIRES ...
+                        </td>
+                        <td>A, B COLOR 4<br>C, D COLOR 130<br>E, F COLOR 132</td>
+                    </tr>
+                    <tr>
+                        <td>PISO_05 <br>
+                            PISO_05_UCA<br>
+                            PISO_05_COMUN<br>
+                            PISO_05_COMUN_UCA<br>
+                            PISO_05_SINTECHO<br>
+                            PISO_05_SINTECHO_UCA<br>
+                            PISO_05_AIRES ...
+                        </td>
+                        <td>A, B COLOR 5<br>C, D COLOR 160<br>E, F COLOR 162</td>
+                    </tr>
+                    <tr>
+                        <td>PISO_06 ... <br>
+                            PISO_06_UCA ... <br>
+                            PISO_06_COMUN ...<br>
+                            PISO_06_COMUN_UCA ...<br>
+                            PISO_06_SINTECHO ...<br>
+                            PISO_06_SINTECHO_UCA ...<br>
+                            PISO_06_AIRES ...
+                        </td>
+                        <td>A, B COLOR 6<br>C, D COLOR 210<br>E, F COLOR 212</td>
+                    </tr>
+                    <tr><td>PISO_71 (UCA, COMUN) </td><td>71</td></tr>
+                    <tr><td>PISO_81 (UCA, COMUN) </td><td>81</td></tr>
+                    <tr><td>PISO_82 (UCA, COMUN) </td><td>82</td></tr>
+                    <tr><td>PISO_83 (UCA, COMUN) </td><td>83</td></tr>
+                    <tr><td>PISO_XX (ECONOMICA) </td><td>200</td></tr>
+                    <tr><td>PISO_XX (DESOCUPADO) </td><td>163</td></tr>
+                    <tr>
+                        <td>SERVIDUMBRE</td>
+                        <td>7</td>
+                      </tr>
+                      <tr>
+                        <td>TG_AREA_INVADIDA</td>
+                        <td>7</td>
+                      </tr>
+                      <tr>
+                        <td>TG_EJE_VIA</td>
+                        <td>7</td>
+                      </tr>
+                      <tr>
+                        <td>TG_MANZANA</td>
+                        <td>4</td>
+                      </tr>
+                      <tr>
+                        <td>TG_PUERTAS</td>
+                        <td>1,2,3,4,5,6,7 (SECUENCIA SEGUN PALETA DE
+                            COLORES CAD)</td>
+                      </tr>
+                      <tr>
+                        <td>TG_SECTORES</td>
+                        <td>202</td>
+                      </tr>
+
+
+                </table>
+            </div>
+            
+            <div class="column">
+                <div class="section-title">ESTILO DE TEXTOS</div>
+                <table class="modern-table">
+                    <tr><td>TG_MANZANA</td><td>ARIAL</td><td>3.00</td></tr>
+                    <tr><td>TG_LOTE</td><td>ROMANS</td><td>1.00</td></tr>
+                    <tr><td>TG_PUERTA</td><td>ROMANS</td><td>0.70</td></tr>
+                    <tr><td>TG_PUERTA</td><td>PUNTO</td><td>1.00</td></tr>
+                    <tr><td>TG_AREA_INVADIDA</td><td>ROMANS</td><td>0.50</td></tr>
+                    <tr><td>TG_BLOQUE_INVADIDO</td><td>ROMANS</td><td>0.20</td></tr>
+                    <tr><td>TG_EJE_VIA</td><td>ROMANT</td><td>1.00</td></tr>
+                    <tr><td>COMERCIO</td><td>ROMANS</td><td>0.10</td></tr>
+                    <tr><td>EDIFICA</td><td>ROMANS</td><td>0.60</td></tr>
+                    <tr><td>EDIFICA_UCA</td><td>ROMANS</td><td>0.30</td></tr>
+                </table>
+                
+                <div class="section-title">ESPECIFICACIONES GENERALES</div>
+                <table class="modern-table">
+                    <tr><td>GROSOR DE LINEA</td><td>(Todas las Capas) - 0.05 mm</td></tr>
+                    <tr><td>TIPO DE LINEA</td><td>(Todas las Capas) - Continuo<br>(Servidumbre) - Dashed2</td></tr>
+                    <tr><td>TRANSPARENCIA</td><td>(Todas las Capas) - 0</td></tr>
+                    <tr><td>AJUSTE DE TEXTOS</td><td>(Todas las Capas) - LEFT</td></tr>
+                </table>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
